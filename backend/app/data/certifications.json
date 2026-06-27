@@ -1,0 +1,200 @@
+{
+  "TensorFlow Developer Certificate": {
+    "provider": "Google",
+    "url": "https://www.tensorflow.org/certificate",
+    "level": "Intermediate",
+    "relevant_skills": ["TensorFlow", "Deep Learning", "Machine Learning"]
+  },
+  "AWS Certified Machine Learning – Specialty": {
+    "provider": "AWS",
+    "url": "https://aws.amazon.com/certification/certified-machine-learning-specialty/",
+    "level": "Advanced",
+    "relevant_skills": ["Machine Learning", "AWS", "MLOps"]
+  },
+  "Machine Learning Specialization (DeepLearning.AI)": {
+    "provider": "DeepLearning.AI",
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "level": "Beginner",
+    "relevant_skills": ["Machine Learning", "Statistics", "Python"]
+  },
+  "Professional Certificate in Machine Learning (IBM)": {
+    "provider": "IBM",
+    "url": "https://www.coursera.org/professional-certificates/ibm-machine-learning",
+    "level": "Intermediate",
+    "relevant_skills": ["Machine Learning", "scikit-learn", "Python"]
+  },
+  "Generative AI with Large Language Models (DeepLearning.AI)": {
+    "provider": "DeepLearning.AI",
+    "url": "https://www.coursera.org/learn/generative-ai-with-llms",
+    "level": "Advanced",
+    "relevant_skills": ["Natural Language Processing", "Hugging Face", "Deep Learning"]
+  },
+  "DeepLearning.AI TensorFlow Developer Professional Certificate": {
+    "provider": "DeepLearning.AI",
+    "url": "https://www.coursera.org/professional-certificates/tensorflow-in-practice",
+    "level": "Intermediate",
+    "relevant_skills": ["TensorFlow", "Deep Learning", "Computer Vision"]
+  },
+  "Microsoft Certified: Azure AI Engineer Associate": {
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/",
+    "level": "Intermediate",
+    "relevant_skills": ["Azure", "Machine Learning", "Natural Language Processing"]
+  },
+  "Google Data Analytics Professional Certificate": {
+    "provider": "Google",
+    "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+    "level": "Beginner",
+    "relevant_skills": ["Data Analysis", "SQL", "Excel"]
+  },
+  "IBM Data Science Professional Certificate": {
+    "provider": "IBM",
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+    "level": "Beginner",
+    "relevant_skills": ["Data Analysis", "Python", "Machine Learning"]
+  },
+  "Microsoft Certified: Azure Data Scientist Associate": {
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-scientist/",
+    "level": "Intermediate",
+    "relevant_skills": ["Azure", "Machine Learning", "Statistics"]
+  },
+  "Data Science Specialization (Coursera)": {
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/specializations/jhu-data-science",
+    "level": "Beginner",
+    "relevant_skills": ["R", "Statistics", "Data Analysis"]
+  },
+  "Microsoft Certified: Power BI Data Analyst Associate": {
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/",
+    "level": "Beginner",
+    "relevant_skills": ["Power BI", "Data Visualization", "Data Analysis"]
+  },
+  "IBM Data Analyst Professional Certificate": {
+    "provider": "IBM",
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-analyst",
+    "level": "Beginner",
+    "relevant_skills": ["Data Analysis", "SQL", "Excel"]
+  },
+  "Meta Full Stack Developer Professional Certificate": {
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/professional-certificates/meta-full-stack-developer",
+    "level": "Intermediate",
+    "relevant_skills": ["React", "Node.js", "JavaScript"]
+  },
+  "freeCodeCamp Full Stack Certification": {
+    "provider": "Coursera",
+    "url": "https://www.freecodecamp.org/learn/",
+    "level": "Beginner",
+    "relevant_skills": ["HTML", "CSS", "JavaScript", "Node.js"]
+  },
+  "Microsoft Certified: Azure Developer Associate": {
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-developer/",
+    "level": "Intermediate",
+    "relevant_skills": ["Azure", "REST API", "CI/CD"]
+  },
+  "AWS Certified Developer – Associate": {
+    "provider": "AWS",
+    "url": "https://aws.amazon.com/certification/certified-developer-associate/",
+    "level": "Intermediate",
+    "relevant_skills": ["AWS", "REST API", "Microservices"]
+  },
+  "Oracle Certified Professional: Java SE Developer": {
+    "provider": "Oracle",
+    "url": "https://education.oracle.com/java-se-developer/pexam_1Z0-829",
+    "level": "Intermediate",
+    "relevant_skills": ["Java", "Data Structures", "Algorithms"]
+  },
+  "Meta Front-End Developer Professional Certificate": {
+    "provider": "Coursera",
+    "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+    "level": "Beginner",
+    "relevant_skills": ["React", "HTML", "CSS", "JavaScript"]
+  },
+  "freeCodeCamp Responsive Web Design Certification": {
+    "provider": "Coursera",
+    "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+    "level": "Beginner",
+    "relevant_skills": ["HTML", "CSS"]
+  },
+  "JavaScript Algorithms and Data Structures (freeCodeCamp)": {
+    "provider": "Coursera",
+    "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
+    "level": "Beginner",
+    "relevant_skills": ["JavaScript", "Data Structures", "Algorithms"]
+  },
+  "AWS Certified DevOps Engineer – Professional": {
+    "provider": "AWS",
+    "url": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
+    "level": "Advanced",
+    "relevant_skills": ["AWS", "CI/CD", "Docker"]
+  },
+  "Certified Kubernetes Administrator (CKA)": {
+    "provider": "Coursera",
+    "url": "https://www.cncf.io/certification/cka/",
+    "level": "Advanced",
+    "relevant_skills": ["Kubernetes", "Docker", "Linux"]
+  },
+  "Docker Certified Associate": {
+    "provider": "Coursera",
+    "url": "https://training.mirantis.com/dca-certification-exam/",
+    "level": "Intermediate",
+    "relevant_skills": ["Docker", "Linux"]
+  },
+  "Microsoft Certified: DevOps Engineer Expert": {
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/",
+    "level": "Advanced",
+    "relevant_skills": ["CI/CD", "Azure", "Terraform"]
+  },
+  "AWS Certified Solutions Architect – Associate": {
+    "provider": "AWS",
+    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "level": "Intermediate",
+    "relevant_skills": ["AWS", "Networking", "Linux"]
+  },
+  "Microsoft Certified: Azure Administrator Associate": {
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+    "level": "Intermediate",
+    "relevant_skills": ["Azure", "Networking"]
+  },
+  "Google Cloud Professional Cloud Architect": {
+    "provider": "Google",
+    "url": "https://cloud.google.com/learn/certification/cloud-architect",
+    "level": "Advanced",
+    "relevant_skills": ["GCP", "Kubernetes", "Terraform"]
+  },
+  "AWS Certified Cloud Practitioner": {
+    "provider": "AWS",
+    "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+    "level": "Beginner",
+    "relevant_skills": ["AWS"]
+  },
+  "CompTIA Security+": {
+    "provider": "Coursera",
+    "url": "https://www.comptia.org/certifications/security",
+    "level": "Beginner",
+    "relevant_skills": ["Networking", "Risk Assessment", "Cryptography"]
+  },
+  "Certified Ethical Hacker (CEH)": {
+    "provider": "Coursera",
+    "url": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
+    "level": "Advanced",
+    "relevant_skills": ["Penetration Testing", "Networking"]
+  },
+  "Google Cybersecurity Professional Certificate": {
+    "provider": "Google",
+    "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+    "level": "Beginner",
+    "relevant_skills": ["Networking", "SIEM", "Incident Response"]
+  },
+  "Microsoft Certified: Security, Compliance, and Identity Fundamentals": {
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+    "level": "Beginner",
+    "relevant_skills": ["Risk Assessment", "Cryptography"]
+  }
+}

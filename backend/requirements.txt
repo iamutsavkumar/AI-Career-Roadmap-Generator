@@ -1,0 +1,36 @@
+# Backend Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# Database
+sqlalchemy==2.0.35
+
+# File Processing
+PyPDF2==3.0.1
+pdfplumber==0.11.4
+
+# AI / NLP
+spacy==3.7.6
+scikit-learn==1.5.2
+numpy==1.26.4
+rapidfuzz==3.9.6
+
+# Optional: enables an extra semantic-similarity matching pass in the Skill
+# Gap Engine (app/utils/embedding_loader.py). Pulls in torch as a transitive
+# dependency, which is large (multi-GB with CUDA wheels on Linux). The app
+# works correctly without it -- it automatically falls back to alias +
+# RapidFuzz matching, which already covers the synonym/abbreviation cases
+# (ML/JS/PyTorch-Torch, etc). Comment out the line below if disk space is
+# constrained.
+sentence-transformers==3.1.1
+
+# Utilities
+python-dotenv==1.0.1
+email-validator==2.2.0
+phonenumbers==8.13.45
+
+# Logging / Dev
+python-jose==3.3.0

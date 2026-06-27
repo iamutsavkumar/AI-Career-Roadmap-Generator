@@ -1,0 +1,201 @@
+{
+  "Machine Learning Engineer": {
+    "role": "Machine Learning Engineer",
+    "skills": [
+      "Python", "Machine Learning", "Deep Learning", "Statistics", "SQL",
+      "TensorFlow", "PyTorch", "MLOps", "Data Structures", "Algorithms",
+      "scikit-learn", "Pandas", "NumPy", "Linux"
+    ],
+    "tools": ["Jupyter", "Docker", "Git", "Kubernetes", "Airflow"],
+    "certifications": [
+      "TensorFlow Developer Certificate",
+      "AWS Certified Machine Learning – Specialty",
+      "Machine Learning Specialization (DeepLearning.AI)",
+      "Professional Certificate in Machine Learning (IBM)"
+    ],
+    "projects": [
+      "Spam Email Classifier",
+      "House Price Prediction Model",
+      "Customer Churn Prediction System",
+      "Recommendation Engine"
+    ]
+  },
+  "Data Scientist": {
+    "role": "Data Scientist",
+    "skills": [
+      "Python", "R", "Statistics", "SQL", "Machine Learning",
+      "Data Analysis", "Data Visualization", "Pandas", "NumPy",
+      "scikit-learn", "Excel", "Big Data"
+    ],
+    "tools": ["Jupyter", "Tableau", "Power BI", "Git", "Excel"],
+    "certifications": [
+      "Google Data Analytics Professional Certificate",
+      "IBM Data Science Professional Certificate",
+      "Microsoft Certified: Azure Data Scientist Associate",
+      "Data Science Specialization (Coursera)"
+    ],
+    "projects": [
+      "Exploratory Data Analysis on Public Dataset",
+      "A/B Testing Framework",
+      "Sales Forecasting Dashboard",
+      "Customer Segmentation Analysis"
+    ]
+  },
+  "AI Engineer": {
+    "role": "AI Engineer",
+    "skills": [
+      "Python", "Machine Learning", "Deep Learning", "Natural Language Processing",
+      "Computer Vision", "TensorFlow", "PyTorch", "Hugging Face",
+      "MLOps", "SQL", "Statistics", "Sentence Transformers"
+    ],
+    "tools": ["Docker", "Kubernetes", "Git", "Jupyter", "Airflow"],
+    "certifications": [
+      "DeepLearning.AI TensorFlow Developer Professional Certificate",
+      "AWS Certified Machine Learning – Specialty",
+      "Microsoft Certified: Azure AI Engineer Associate",
+      "Generative AI with Large Language Models (DeepLearning.AI)"
+    ],
+    "projects": [
+      "Chatbot with Transformer Models",
+      "Image Classification Web App",
+      "Document Question-Answering System",
+      "Face Recognition Attendance System"
+    ]
+  },
+  "Data Analyst": {
+    "role": "Data Analyst",
+    "skills": [
+      "SQL", "Excel", "Python", "Data Analysis", "Data Visualization",
+      "Statistics", "Power BI", "Tableau"
+    ],
+    "tools": ["Excel", "Tableau", "Power BI", "Git"],
+    "certifications": [
+      "Google Data Analytics Professional Certificate",
+      "Microsoft Certified: Power BI Data Analyst Associate",
+      "IBM Data Analyst Professional Certificate"
+    ],
+    "projects": [
+      "Sales Performance Dashboard",
+      "Survey Data Analysis Report",
+      "E-commerce Customer Behavior Analysis",
+      "Financial KPI Tracker"
+    ]
+  },
+  "Full Stack Developer": {
+    "role": "Full Stack Developer",
+    "skills": [
+      "JavaScript", "TypeScript", "HTML", "CSS", "React", "Node.js",
+      "SQL", "MongoDB", "REST API", "Git", "Python"
+    ],
+    "tools": ["Git", "Docker", "Postman", "VS Code"],
+    "certifications": [
+      "Meta Full Stack Developer Professional Certificate",
+      "freeCodeCamp Full Stack Certification",
+      "Microsoft Certified: Azure Developer Associate"
+    ],
+    "projects": [
+      "E-commerce Web Application",
+      "Real-time Chat Application",
+      "Task Management Tool",
+      "Personal Portfolio with CMS"
+    ]
+  },
+  "Backend Developer": {
+    "role": "Backend Developer",
+    "skills": [
+      "Python", "Java", "Node.js", "SQL", "REST API", "Microservices",
+      "MongoDB", "PostgreSQL", "Redis", "Git", "Docker"
+    ],
+    "tools": ["Docker", "Postman", "Git", "Kubernetes"],
+    "certifications": [
+      "AWS Certified Developer – Associate",
+      "Oracle Certified Professional: Java SE Developer",
+      "Microsoft Certified: Azure Developer Associate"
+    ],
+    "projects": [
+      "RESTful API for an E-commerce Platform",
+      "Authentication & Authorization Microservice",
+      "Job Queue / Task Scheduler System",
+      "Rate-Limited API Gateway"
+    ]
+  },
+  "Frontend Developer": {
+    "role": "Frontend Developer",
+    "skills": [
+      "HTML", "CSS", "JavaScript", "TypeScript", "React", "Vue.js",
+      "Tailwind CSS", "REST API", "Git"
+    ],
+    "tools": ["Git", "VS Code", "Figma", "Webpack"],
+    "certifications": [
+      "Meta Front-End Developer Professional Certificate",
+      "freeCodeCamp Responsive Web Design Certification",
+      "JavaScript Algorithms and Data Structures (freeCodeCamp)"
+    ],
+    "projects": [
+      "Responsive Portfolio Website",
+      "E-commerce Product Catalog UI",
+      "Interactive Dashboard with Charts",
+      "Single Page Application with React Router"
+    ]
+  },
+  "DevOps Engineer": {
+    "role": "DevOps Engineer",
+    "skills": [
+      "Linux", "Docker", "Kubernetes", "CI/CD", "AWS", "Terraform",
+      "Bash", "Git", "Jenkins", "Python"
+    ],
+    "tools": ["Docker", "Kubernetes", "Jenkins", "Terraform", "Git"],
+    "certifications": [
+      "AWS Certified DevOps Engineer – Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Docker Certified Associate",
+      "Microsoft Certified: DevOps Engineer Expert"
+    ],
+    "projects": [
+      "CI/CD Pipeline for a Microservices App",
+      "Infrastructure as Code with Terraform",
+      "Kubernetes Cluster Monitoring Setup",
+      "Automated Deployment Pipeline with Jenkins"
+    ]
+  },
+  "Cloud Engineer": {
+    "role": "Cloud Engineer",
+    "skills": [
+      "AWS", "Azure", "GCP", "Linux", "Docker", "Kubernetes",
+      "Terraform", "Networking", "Python", "Bash"
+    ],
+    "tools": ["Terraform", "Docker", "Kubernetes", "Git"],
+    "certifications": [
+      "AWS Certified Solutions Architect – Associate",
+      "Microsoft Certified: Azure Administrator Associate",
+      "Google Cloud Professional Cloud Architect",
+      "AWS Certified Cloud Practitioner"
+    ],
+    "projects": [
+      "Multi-tier Web App Deployment on AWS",
+      "Auto-scaling Infrastructure Setup",
+      "Cloud Cost Optimization Dashboard",
+      "Serverless API with AWS Lambda"
+    ]
+  },
+  "Cybersecurity Analyst": {
+    "role": "Cybersecurity Analyst",
+    "skills": [
+      "Networking", "Linux", "Python", "SIEM", "Penetration Testing",
+      "Cryptography", "Incident Response", "Risk Assessment"
+    ],
+    "tools": ["Wireshark", "Nmap", "Metasploit", "Splunk"],
+    "certifications": [
+      "CompTIA Security+",
+      "Certified Ethical Hacker (CEH)",
+      "Google Cybersecurity Professional Certificate",
+      "Microsoft Certified: Security, Compliance, and Identity Fundamentals"
+    ],
+    "projects": [
+      "Network Vulnerability Assessment Report",
+      "Intrusion Detection System",
+      "Phishing Simulation & Awareness Campaign",
+      "Security Incident Response Playbook"
+    ]
+  }
+}

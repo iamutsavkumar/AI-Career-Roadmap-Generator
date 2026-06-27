@@ -1,0 +1,102 @@
+{
+  "Computer Vision": [
+    {"title": "Face Recognition Attendance System", "difficulty": "Intermediate", "skills_gained": ["Computer Vision", "OpenCV", "Python"], "estimated_weeks": 4},
+    {"title": "Object Detection Application", "difficulty": "Intermediate", "skills_gained": ["Computer Vision", "TensorFlow", "OpenCV"], "estimated_weeks": 5},
+    {"title": "Plant Disease Detection System", "difficulty": "Advanced", "skills_gained": ["Computer Vision", "Deep Learning", "PyTorch"], "estimated_weeks": 6}
+  ],
+  "Machine Learning": [
+    {"title": "Customer Churn Prediction System", "difficulty": "Beginner", "skills_gained": ["Machine Learning", "scikit-learn", "Pandas"], "estimated_weeks": 3},
+    {"title": "House Price Prediction Model", "difficulty": "Beginner", "skills_gained": ["Machine Learning", "Statistics", "scikit-learn"], "estimated_weeks": 2},
+    {"title": "Recommendation Engine", "difficulty": "Intermediate", "skills_gained": ["Machine Learning", "Pandas", "NumPy"], "estimated_weeks": 4}
+  ],
+  "Deep Learning": [
+    {"title": "Handwritten Digit Recognition (MNIST)", "difficulty": "Beginner", "skills_gained": ["Deep Learning", "TensorFlow", "Keras"], "estimated_weeks": 2},
+    {"title": "Image Caption Generator", "difficulty": "Advanced", "skills_gained": ["Deep Learning", "PyTorch", "Natural Language Processing"], "estimated_weeks": 6}
+  ],
+  "Natural Language Processing": [
+    {"title": "Sentiment Analysis on Product Reviews", "difficulty": "Beginner", "skills_gained": ["Natural Language Processing", "spaCy", "Python"], "estimated_weeks": 3},
+    {"title": "Document Question-Answering System", "difficulty": "Advanced", "skills_gained": ["Natural Language Processing", "Hugging Face", "Sentence Transformers"], "estimated_weeks": 6},
+    {"title": "Chatbot with Transformer Models", "difficulty": "Advanced", "skills_gained": ["Natural Language Processing", "Hugging Face", "Deep Learning"], "estimated_weeks": 5}
+  ],
+  "MLOps": [
+    {"title": "End-to-End ML Pipeline with CI/CD", "difficulty": "Advanced", "skills_gained": ["MLOps", "Docker", "CI/CD"], "estimated_weeks": 5},
+    {"title": "Model Monitoring Dashboard", "difficulty": "Intermediate", "skills_gained": ["MLOps", "Docker", "Python"], "estimated_weeks": 3}
+  ],
+  "Statistics": [
+    {"title": "A/B Testing Framework", "difficulty": "Beginner", "skills_gained": ["Statistics", "Python", "Data Analysis"], "estimated_weeks": 2},
+    {"title": "Survey Data Analysis Report", "difficulty": "Beginner", "skills_gained": ["Statistics", "Excel", "Data Visualization"], "estimated_weeks": 2}
+  ],
+  "SQL": [
+    {"title": "Sales Performance Dashboard (SQL + BI)", "difficulty": "Beginner", "skills_gained": ["SQL", "Power BI", "Data Analysis"], "estimated_weeks": 2},
+    {"title": "Database Schema Design for an E-commerce App", "difficulty": "Beginner", "skills_gained": ["SQL", "PostgreSQL"], "estimated_weeks": 2}
+  ],
+  "Data Analysis": [
+    {"title": "E-commerce Customer Behavior Analysis", "difficulty": "Beginner", "skills_gained": ["Data Analysis", "Pandas", "Data Visualization"], "estimated_weeks": 3},
+    {"title": "Financial KPI Tracker", "difficulty": "Intermediate", "skills_gained": ["Data Analysis", "Excel", "Power BI"], "estimated_weeks": 3}
+  ],
+  "Data Visualization": [
+    {"title": "Interactive Sales Dashboard", "difficulty": "Beginner", "skills_gained": ["Data Visualization", "Tableau", "SQL"], "estimated_weeks": 2}
+  ],
+  "TensorFlow": [
+    {"title": "Image Classifier with Transfer Learning", "difficulty": "Intermediate", "skills_gained": ["TensorFlow", "Deep Learning", "Computer Vision"], "estimated_weeks": 4}
+  ],
+  "PyTorch": [
+    {"title": "Custom Neural Network from Scratch", "difficulty": "Advanced", "skills_gained": ["PyTorch", "Deep Learning"], "estimated_weeks": 4}
+  ],
+  "Docker": [
+    {"title": "Containerized REST API Deployment", "difficulty": "Beginner", "skills_gained": ["Docker", "REST API"], "estimated_weeks": 2}
+  ],
+  "Kubernetes": [
+    {"title": "Kubernetes Cluster Monitoring Setup", "difficulty": "Advanced", "skills_gained": ["Kubernetes", "Docker"], "estimated_weeks": 5}
+  ],
+  "AWS": [
+    {"title": "Serverless API with AWS Lambda", "difficulty": "Intermediate", "skills_gained": ["AWS", "REST API"], "estimated_weeks": 3},
+    {"title": "Multi-tier Web App Deployment on AWS", "difficulty": "Intermediate", "skills_gained": ["AWS", "Linux", "Networking"], "estimated_weeks": 4}
+  ],
+  "Azure": [
+    {"title": "Azure App Service Deployment Pipeline", "difficulty": "Intermediate", "skills_gained": ["Azure", "CI/CD"], "estimated_weeks": 3}
+  ],
+  "GCP": [
+    {"title": "Cloud Cost Optimization Dashboard", "difficulty": "Intermediate", "skills_gained": ["GCP", "Data Visualization"], "estimated_weeks": 3}
+  ],
+  "CI/CD": [
+    {"title": "Automated Deployment Pipeline with Jenkins", "difficulty": "Intermediate", "skills_gained": ["CI/CD", "Jenkins", "Git"], "estimated_weeks": 3}
+  ],
+  "Terraform": [
+    {"title": "Infrastructure as Code with Terraform", "difficulty": "Intermediate", "skills_gained": ["Terraform", "AWS"], "estimated_weeks": 3}
+  ],
+  "React": [
+    {"title": "Single Page Application with React Router", "difficulty": "Beginner", "skills_gained": ["React", "JavaScript"], "estimated_weeks": 3},
+    {"title": "Real-time Chat Application", "difficulty": "Intermediate", "skills_gained": ["React", "Node.js", "REST API"], "estimated_weeks": 4}
+  ],
+  "Node.js": [
+    {"title": "RESTful API for an E-commerce Platform", "difficulty": "Intermediate", "skills_gained": ["Node.js", "REST API", "MongoDB"], "estimated_weeks": 4}
+  ],
+  "REST API": [
+    {"title": "Rate-Limited API Gateway", "difficulty": "Intermediate", "skills_gained": ["REST API", "Redis"], "estimated_weeks": 3}
+  ],
+  "Microservices": [
+    {"title": "Authentication & Authorization Microservice", "difficulty": "Advanced", "skills_gained": ["Microservices", "REST API", "Docker"], "estimated_weeks": 4}
+  ],
+  "HTML": [
+    {"title": "Responsive Portfolio Website", "difficulty": "Beginner", "skills_gained": ["HTML", "CSS"], "estimated_weeks": 2}
+  ],
+  "CSS": [
+    {"title": "E-commerce Product Catalog UI", "difficulty": "Beginner", "skills_gained": ["CSS", "Tailwind CSS", "HTML"], "estimated_weeks": 2}
+  ],
+  "JavaScript": [
+    {"title": "Interactive Dashboard with Charts", "difficulty": "Beginner", "skills_gained": ["JavaScript", "Data Visualization"], "estimated_weeks": 3}
+  ],
+  "Penetration Testing": [
+    {"title": "Network Vulnerability Assessment Report", "difficulty": "Intermediate", "skills_gained": ["Penetration Testing", "Nmap"], "estimated_weeks": 3}
+  ],
+  "SIEM": [
+    {"title": "Intrusion Detection System", "difficulty": "Advanced", "skills_gained": ["SIEM", "Splunk", "Networking"], "estimated_weeks": 4}
+  ],
+  "Incident Response": [
+    {"title": "Security Incident Response Playbook", "difficulty": "Intermediate", "skills_gained": ["Incident Response", "Risk Assessment"], "estimated_weeks": 2}
+  ],
+  "Networking": [
+    {"title": "Phishing Simulation & Awareness Campaign", "difficulty": "Beginner", "skills_gained": ["Networking", "Risk Assessment"], "estimated_weeks": 2}
+  ]
+}
