@@ -3,7 +3,7 @@ import { ChevronDown } from 'lucide-react'
 import DashboardLayout from '../components/DashboardLayout'
 import Card from '../components/Card'
 import Button from '../components/Button'
-import { useCareer } from '../context/CareerContext'
+import { useCareer } from '../contexts/CareerContext'
 import { getApiErrorMessage } from '../services/api'
 import * as coachService from '../services/coachService'
 

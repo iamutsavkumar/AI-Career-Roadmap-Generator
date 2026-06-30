@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
-import { AuthProvider } from './context/AuthContext'
-import { CareerProvider } from './context/CareerContext'
+import { AuthProvider } from './contexts/AuthContext'
+import { CareerProvider } from './contexts/CareerContext'
 import ProtectedRoute from './components/ProtectedRoute'
 
 import Login from './pages/Login'

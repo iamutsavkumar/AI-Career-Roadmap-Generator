@@ -1,6 +1,6 @@
 import DashboardLayout from '../components/DashboardLayout'
 import Card from '../components/Card'
-import { useAuth } from '../context/AuthContext'
+import { useAuth } from '../contexts/AuthContext'
 
 export default function Profile() {
   const { user } = useAuth()

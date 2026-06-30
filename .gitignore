@@ -12,6 +12,9 @@ backend/.venv/
 node_modules/
 dist/
 
+backend/app/uploads/
+uploads/
+
 # Environment variables
 .env
 .env.*

@@ -17,7 +17,7 @@ from pydantic import BaseModel
 
 from app.database.session import get_db
 from app.models.user import User
-from app.utils.auth_dependencies import get_current_admin_user
+from app.dependencies.auth_dependencies import get_current_admin_user
 from app.schemas.admin_schemas import AdminStatsResponse
 from app.schemas.auth_schemas import UserProfileResponse
 from app.services.admin_service import get_admin_stats, list_all_users, set_user_active_status

@@ -13,7 +13,7 @@ from sqlalchemy.orm import Session
 
 from app.database.session import get_db
 from app.models.user import User
-from app.utils.auth_dependencies import get_current_user
+from app.dependencies.auth_dependencies import get_current_user
 from app.schemas.chat_schemas import ChatRequest, ChatResponse, ChatHistoryResponse, ChatMessageOut
 from app.services.chat_service import send_chat_message, get_chat_history, list_chat_sessions
 

@@ -13,7 +13,7 @@ from sqlalchemy.orm import Session
 from app.database.session import get_db
 from app.models.user import User
 from app.models.interview_session import InterviewSession
-from app.utils.auth_dependencies import get_current_user
+from app.dependencies.auth_dependencies import get_current_user
 from app.schemas.interview_schemas import InterviewQuestionRequest, InterviewQuestionResponse
 from app.services.interview_question_service import generate_interview_questions
 

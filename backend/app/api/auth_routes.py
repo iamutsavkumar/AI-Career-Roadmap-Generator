@@ -22,7 +22,7 @@ from app.schemas.auth_schemas import (
     UserProfileResponse,
 )
 from app.services.auth_service import register_user, authenticate_user, issue_token_for_user
-from app.utils.auth_dependencies import get_current_user
+from app.dependencies.auth_dependencies import get_current_user
 
 logger = logging.getLogger(__name__)
 

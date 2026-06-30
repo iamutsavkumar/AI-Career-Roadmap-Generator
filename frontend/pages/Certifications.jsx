@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { ExternalLink } from 'lucide-react'
 import DashboardLayout from '../components/DashboardLayout'
 import Card from '../components/Card'
-import { useCareer } from '../context/CareerContext'
+import { useCareer } from '../contexts/CareerContext'
 import * as roadmapService from '../services/roadmapService'
 
 export default function Certifications() {

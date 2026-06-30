@@ -9,7 +9,7 @@ import logging
 from fastapi import APIRouter, Depends
 
 from app.models.user import User
-from app.utils.auth_dependencies import get_current_user
+from app.dependencies.auth_dependencies import get_current_user
 from app.schemas.job_match_schemas import JobMatchRequest, JobMatchResponse
 from app.services.job_match_service import match_resume_to_job
 

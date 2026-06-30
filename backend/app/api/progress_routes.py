@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session
 
 from app.database.session import get_db
 from app.models.user import User
-from app.utils.auth_dependencies import get_current_user
+from app.dependencies.auth_dependencies import get_current_user
 from app.schemas.progress_schemas import (
     SaveRoadmapRequest,
     SkillProgressUpdateRequest,

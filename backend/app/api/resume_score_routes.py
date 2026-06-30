@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.database.session import get_db
 from app.models.user import User
-from app.utils.auth_dependencies import get_current_user
+from app.dependencies.auth_dependencies import get_current_user
 from app.schemas.resume_score_schemas import ResumeScoreRequest, ResumeScoreResponse
 from app.services.resume_db_service import get_resume_by_id, update_resume_score
 from app.services.resume_scoring_service import score_resume

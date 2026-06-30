@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import { Send, Bot, User as UserIcon } from 'lucide-react'
 import DashboardLayout from '../components/DashboardLayout'
 import Card from '../components/Card'
-import { useCareer } from '../context/CareerContext'
+import { useCareer } from '../contexts/CareerContext'
 import { getApiErrorMessage } from '../services/api'
 import * as coachService from '../services/coachService'
 

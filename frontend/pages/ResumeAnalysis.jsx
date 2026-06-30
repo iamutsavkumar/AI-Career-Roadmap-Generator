@@ -5,7 +5,7 @@ import Card from '../components/Card'
 import Button from '../components/Button'
 import ScoreBreakdownChart from '../components/charts/ScoreBreakdownChart'
 import PercentageGauge from '../components/charts/PercentageGauge'
-import { useCareer } from '../context/CareerContext'
+import { useCareer } from '../contexts/CareerContext'
 import { getApiErrorMessage } from '../services/api'
 import * as resumeService from '../services/resumeService'
 
