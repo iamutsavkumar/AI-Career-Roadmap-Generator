@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { ChevronDown } from 'lucide-react'
-import DashboardLayout from '../components/DashboardLayout'
+import DashboardLayout from '../layouts/DashboardLayout'
 import Card from '../components/Card'
 import Button from '../components/Button'
 import { useCareer } from '../contexts/CareerContext'

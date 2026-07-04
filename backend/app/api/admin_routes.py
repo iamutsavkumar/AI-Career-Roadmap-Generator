@@ -14,7 +14,6 @@ import logging
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from pydantic import BaseModel
-
 from app.database.session import get_db
 from app.models.user import User
 from app.dependencies.auth_dependencies import get_current_admin_user

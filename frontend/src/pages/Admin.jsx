@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Users, FileText, Map, MessageSquare } from 'lucide-react'
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts'
-import DashboardLayout from '../components/DashboardLayout'
+import DashboardLayout from '../layouts/DashboardLayout'
 import Card from '../components/Card'
 import api from '../services/api'
 

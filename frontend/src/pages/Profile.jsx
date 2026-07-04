@@ -1,4 +1,4 @@
-import DashboardLayout from '../components/DashboardLayout'
+import DashboardLayout from "../layouts/DashboardLayout";
 import Card from '../components/Card'
 import { useAuth } from '../contexts/AuthContext'
 

@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react'
 import { Upload, FileText, Loader2 } from 'lucide-react'
-import DashboardLayout from '../components/DashboardLayout'
+import DashboardLayout from '../layouts/DashboardLayout'
 import Card from '../components/Card'
 import Button from '../components/Button'
 import ScoreBreakdownChart from '../components/charts/ScoreBreakdownChart'

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { CheckCircle2, Circle, CircleDot } from 'lucide-react'
-import DashboardLayout from '../components/DashboardLayout'
+import DashboardLayout from '../layouts/DashboardLayout'
 import Card from '../components/Card'
 import { useCareer } from '../contexts/CareerContext'
 import * as roadmapService from '../services/roadmapService'

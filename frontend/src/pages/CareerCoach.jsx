@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
 import { Send, Bot, User as UserIcon } from 'lucide-react'
-import DashboardLayout from '../components/DashboardLayout'
+import DashboardLayout from '../layouts/DashboardLayout'
 import Card from '../components/Card'
 import { useCareer } from '../contexts/CareerContext'
 import { getApiErrorMessage } from '../services/api'
