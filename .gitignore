@@ -8,6 +8,7 @@ __pycache__/
 backend/venv/
 backend/.venv/
 backend/__pycache__/
+backend/career_roadmap.db
 
 # Frontend
 node_modules/
